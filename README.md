@@ -3,8 +3,7 @@
 This project is a **personal portfolio developed as a mini project for the UBS Trainee selection process**.  
 Its main purpose is to demonstrate front-end development skills, code organization, and familiarity with modern technologies and workflows.
 
-The application was built using **Template 1 of React + TypeScript + Vite**, chosen for its simplicity, performance, and efficient development experience.
-
+The application was built using **Template 1 
 ## About the Template
 
 This template provides a minimal setup to get **React** working with **Vite**, featuring:
